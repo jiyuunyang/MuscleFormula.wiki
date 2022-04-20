@@ -1,0 +1,14 @@
+- [🏠Home](https://github.com/codestates/GG/wiki)
+- 팀
+  - [🧑‍💻Developers](https://github.com/codestates/GG/wiki/Work-Log)
+  - [🤝🏻Teamrule](https://github.com/codestates/GG/wiki/Team-Rule)
+- Tech
+  - [🛠️stack](https://github.com/codestates/GG/wiki/Stack)
+- [기획]()
+  - [✅Requirements](https://github.com/codestates/GG/wiki/Requirements)
+  - [🥫DB schema](https://github.com/codestates/GG/wiki/DB-schema)
+  - [🖌️WireFrame](https://github.com/codestates/GG/wiki/WireFrame)
+  - [📖API](https://github.com/codestates/GG/wiki/API)
+  - [📈 FlowChart](https://github.com/codestates/GG/wiki/Flow-Chart)
+  - [🌐FinalAppView](https://github.com/codestates/GG/wiki/FinalAppView)
+- [기술 레퍼런스](https://github.com/codestates/GG/wiki/References)
